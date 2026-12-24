@@ -1,0 +1,11 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+.build/
+
+# Personal working notes stay local
+private/
+
+.claude/
